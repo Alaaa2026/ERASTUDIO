@@ -1200,15 +1200,22 @@ button {
   justify-content: flex-end;
 }
 
-.footer__nav a {
+.footer__nav a,
+.footer__book-btn {
   font-size: 0.75rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: rgba(176, 144, 144, 0.45);
   transition: color var(--transition);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  font-family: var(--font-body);
 }
 
-.footer__nav a:hover {
+.footer__nav a:hover,
+.footer__book-btn:hover {
   color: var(--color-rose-light);
 }
 

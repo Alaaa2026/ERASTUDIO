@@ -32,21 +32,40 @@ window.addEventListener('scroll', () => {
 const navToggle = document.getElementById('navToggle');
 const navLinks  = document.getElementById('navLinks');
 
+function openNav() {
+  navLinks.classList.add('open');
+  navToggle.setAttribute('aria-expanded', 'true');
+  navToggle.setAttribute('aria-label', 'Close navigation menu');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeNav() {
+  navLinks.classList.remove('open');
+  navToggle.setAttribute('aria-expanded', 'false');
+  navToggle.setAttribute('aria-label', 'Open navigation menu');
+  if (waModal && waModal.hasAttribute('hidden')) {
+    document.body.style.overflow = '';
+  }
+}
+
 navToggle.addEventListener('click', () => {
-  const isOpen = navLinks.classList.toggle('open');
-  navToggle.setAttribute('aria-expanded', String(isOpen));
-  document.body.style.overflow = isOpen ? 'hidden' : '';
+  navLinks.classList.contains('open') ? closeNav() : openNav();
 });
 
 navLinks.querySelectorAll('.nav__link').forEach((link) => {
   link.addEventListener('click', closeNav);
 });
 
-function closeNav() {
-  navLinks.classList.remove('open');
-  navToggle.setAttribute('aria-expanded', 'false');
-  document.body.style.overflow = '';
-}
+document.addEventListener('click', (event) => {
+  if (!navLinks.classList.contains('open')) return;
+  if (!navLinks.contains(event.target) && !navToggle.contains(event.target)) {
+    closeNav();
+  }
+});
+
+window.addEventListener('resize', () => {
+  if (window.innerWidth > 768) closeNav();
+}, { passive: true });
 
 /* ============================================================
    Hero — sparkle particles
@@ -80,10 +99,12 @@ function openModal() {
 
 function closeModal() {
   waModal.setAttribute('hidden', '');
-  document.body.style.overflow = '';
+  if (!navLinks.classList.contains('open')) {
+    document.body.style.overflow = '';
+  }
 }
 
-['whatsappBtn', 'whatsappBtnAbout', 'whatsappBtnNav', 'waFloat'].forEach((id) => {
+['whatsappBtn', 'whatsappBtnAbout', 'whatsappBtnNav', 'waFloat', 'footerBookNow'].forEach((id) => {
   const el = document.getElementById(id);
   if (el) el.addEventListener('click', openModal);
 });
@@ -102,6 +123,9 @@ document.addEventListener('keydown', (event) => {
    ============================================================ */
 const sideNavLinks = document.querySelectorAll('.side-nav__link');
 
+// rootMargin shrinks the detection zone to a band around 40-50% from the top.
+// threshold: 0 fires as soon as any pixel of a section enters the band —
+// reliable even for short sections like Contact.
 const sectionObserver = new IntersectionObserver(
   (entries) => {
     entries.forEach((entry) => {
@@ -113,7 +137,7 @@ const sectionObserver = new IntersectionObserver(
       }
     });
   },
-  { threshold: 0.35 }
+  { rootMargin: '-40% 0px -50% 0px', threshold: 0 }
 );
 
 document.querySelectorAll('section[id]').forEach((section) => {
@@ -125,7 +149,10 @@ document.querySelectorAll('section[id]').forEach((section) => {
    ============================================================ */
 document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
   anchor.addEventListener('click', (event) => {
-    const target = document.querySelector(anchor.getAttribute('href'));
+    const href = anchor.getAttribute('href');
+    if (!href || href === '#') return;
+
+    const target = document.querySelector(href);
     if (!target) return;
 
     event.preventDefault();
