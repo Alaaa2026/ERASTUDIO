@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ERA Studio — Nail Art · Beauty · Self Care</title>
+  <meta name="description" content="ERA Studio — a luxury nail art, beauty, and self-care studio. Book your experience today.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Great+Vibes&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav__container">
+      <a href="#home" class="nav__logo" aria-label="ERA Studio home">
+        <img src="logo.jpeg" alt="ERA Studio" class="nav__logo-img">
+      </a>
+      <ul class="nav__links" id="navLinks" role="list">
+        <li><a href="#services" class="nav__link">Services</a></li>
+        <li><a href="#gallery" class="nav__link">Gallery</a></li>
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+      </ul>
+      <button type="button" class="btn btn--nav" id="whatsappBtnNav" aria-haspopup="dialog">Book Now</button>
+      <button class="nav__toggle" id="navToggle" aria-label="Open navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Side Navigation -->
+  <nav class="side-nav" id="sideNav" aria-label="Page sections">
+    <ul class="side-nav__list" role="list">
+      <li>
+        <a href="#home" class="side-nav__link active" aria-label="Home">
+          <span class="side-nav__label">Home</span>
+          <span class="side-nav__dot"></span>
+        </a>
+      </li>
+      <li>
+        <a href="#services" class="side-nav__link" aria-label="Services">
+          <span class="side-nav__label">Services</span>
+          <span class="side-nav__dot"></span>
+        </a>
+      </li>
+      <li>
+        <a href="#gallery" class="side-nav__link" aria-label="Gallery">
+          <span class="side-nav__label">Gallery</span>
+          <span class="side-nav__dot"></span>
+        </a>
+      </li>
+      <li>
+        <a href="#about" class="side-nav__link" aria-label="About">
+          <span class="side-nav__label">About</span>
+          <span class="side-nav__dot"></span>
+        </a>
+      </li>
+      <li>
+        <a href="#contact" class="side-nav__link" aria-label="Contact">
+          <span class="side-nav__label">Contact</span>
+          <span class="side-nav__dot"></span>
+        </a>
+      </li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero__sparkles" id="sparkleContainer" aria-hidden="true"></div>
+      <div class="hero__content">
+        <span class="hero__eyebrow">Welcome to</span>
+        <h1 class="hero__title">
+          ERA
+          <span class="hero__title-script">Studio</span>
+        </h1>
+        <p class="hero__tagline">Nail Art &bull; Beauty &bull; Self Care</p>
+        <p class="hero__subtitle">Where every visit is a ritual of indulgence.</p>
+        <div class="hero__actions">
+          <button type="button" class="btn btn--whatsapp" id="whatsappBtn" aria-haspopup="dialog">
+            <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Book via WhatsApp
+          </button>
+          <a href="#services" class="btn btn--ghost">Explore Services</a>
+        </div>
+      </div>
+      <div class="hero__scroll-indicator" aria-hidden="true">
+        <span>scroll</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">What We Offer</span>
+          <h2 class="section-title">Our <em>Services</em></h2>
+          <div class="section-divider" aria-hidden="true"></div>
+        </div>
+        <div class="services__grid">
+
+          <article class="service-card reveal reveal--delay-1">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M22 48 C22 48 17 38 19 28 C21 18 28 14 32 14 C36 14 43 18 45 28 C47 38 42 48 42 48" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <ellipse cx="32" cy="49" rx="10" ry="5" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M27 26 Q32 22 37 26" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                <circle cx="32" cy="14" r="3" stroke="currentColor" stroke-width="1.5"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Nail Art</h3>
+            <p class="service-card__desc">Custom nail designs, gel manicures, extensions, and intricate art — crafted to express your unique style.</p>
+            <ul class="service-card__list">
+              <li>Custom nail designs</li>
+              <li>Gel &amp; acrylic extensions</li>
+              <li>Nail art &amp; embellishments</li>
+              <li>Manicure &amp; pedicure</li>
+            </ul>
+            <a href="#booking" class="service-card__link">Book Now <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="service-card service-card--featured service-card--coming-soon reveal reveal--delay-2">
+            <span class="service-card__crown" aria-hidden="true">♛</span>
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="32" cy="24" r="10" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M14 52 C14 40 50 40 50 52" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M25 20 Q32 17 39 20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                <path d="M28 28 Q32 31 36 28" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <span class="coming-soon-badge">Coming Soon</span>
+            <h3 class="service-card__title">Beauty</h3>
+            <p class="service-card__desc">Facial treatments, makeup artistry, brow shaping and lash services — launching soon at ERA Studio.</p>
+            <ul class="service-card__list">
+              <li>Facial treatments</li>
+              <li>Makeup artistry</li>
+              <li>Brow shaping &amp; tinting</li>
+              <li>Lash lifts &amp; extensions</li>
+            </ul>
+          </article>
+
+          <article class="service-card service-card--coming-soon reveal reveal--delay-3">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M32 10 C32 10 18 24 18 36 C18 45 24 50 32 50 C40 50 46 45 46 36 C46 24 32 10 32 10Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                <path d="M25 36 Q32 30 39 36" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                <path d="M32 20 L32 34" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="2 3"/>
+              </svg>
+            </div>
+            <span class="coming-soon-badge">Coming Soon</span>
+            <h3 class="service-card__title">Self Care</h3>
+            <p class="service-card__desc">Relaxation rituals, wellness treatments, and add-ons designed to restore your mind, body, and spirit — launching soon.</p>
+            <ul class="service-card__list">
+              <li>Relaxation massage</li>
+              <li>Wellness rituals</li>
+              <li>Aromatherapy add-ons</li>
+              <li>Skin &amp; body care</li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="gallery" id="gallery">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Our Work</span>
+          <h2 class="section-title">The <em>Gallery</em></h2>
+          <div class="section-divider" aria-hidden="true"></div>
+        </div>
+      </div>
+      <div class="gallery__grid">
+        <figure class="gallery__item gallery__item--tall reveal">
+          <div class="gallery__swatch gallery__swatch--1"></div>
+          <figcaption>Leopard French Tips</figcaption>
+        </figure>
+        <figure class="gallery__item reveal">
+          <div class="gallery__swatch gallery__swatch--2"></div>
+          <figcaption>Rose Gold Chrome</figcaption>
+        </figure>
+        <figure class="gallery__item reveal">
+          <div class="gallery__swatch gallery__swatch--3"></div>
+          <figcaption>Black &amp; Gold Marble</figcaption>
+        </figure>
+        <figure class="gallery__item gallery__item--wide reveal">
+          <div class="gallery__swatch gallery__swatch--4"></div>
+          <figcaption>Blush Ombré Set</figcaption>
+        </figure>
+        <figure class="gallery__item reveal">
+          <div class="gallery__swatch gallery__swatch--5"></div>
+          <figcaption>Midnight Glitter</figcaption>
+        </figure>
+        <figure class="gallery__item gallery__item--tall reveal">
+          <div class="gallery__swatch gallery__swatch--6"></div>
+          <figcaption>Gold Foil Art</figcaption>
+        </figure>
+      </div>
+
+      <!-- Testimonials -->
+      <div class="testimonials">
+        <div class="container">
+          <p class="testimonials__subline">Client Reviews</p>
+          <h3 class="testimonials__heading">What Our Clients <em>Say</em></h3>
+          <div class="testimonials__grid">
+
+            <div class="testimonial-card reveal">
+              <div class="testimonial-card__header">
+                <div class="testimonial-card__avatar testimonial-card__avatar--1">LM</div>
+                <div>
+                  <p class="testimonial-card__name">Lara M.</p>
+                  <div class="testimonial-card__stars">★★★★★</div>
+                </div>
+                <div class="testimonial-card__source" aria-label="Google Review">
+                  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+                </div>
+              </div>
+              <p class="testimonial-card__text">"Absolutely obsessed with my nails! ERA Studio is the best in Messina. The leopard design turned out even better than I imagined 🖤"</p>
+              <p class="testimonial-card__date">2 weeks ago</p>
+            </div>
+
+            <div class="testimonial-card reveal reveal--delay-1">
+              <div class="testimonial-card__header">
+                <div class="testimonial-card__avatar testimonial-card__avatar--2">SR</div>
+                <div>
+                  <p class="testimonial-card__name">Sofia R.</p>
+                  <div class="testimonial-card__stars">★★★★★</div>
+                </div>
+                <div class="testimonial-card__source" aria-label="Google Review">
+                  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+                </div>
+              </div>
+              <p class="testimonial-card__text">"The attention to detail is incredible. I come every month and never leave disappointed. My nails always get so many compliments! ✨"</p>
+              <p class="testimonial-card__date">1 month ago</p>
+            </div>
+
+            <div class="testimonial-card reveal reveal--delay-2">
+              <div class="testimonial-card__header">
+                <div class="testimonial-card__avatar testimonial-card__avatar--3">GC</div>
+                <div>
+                  <p class="testimonial-card__name">Giulia C.</p>
+                  <div class="testimonial-card__stars">★★★★★</div>
+                </div>
+                <div class="testimonial-card__source" aria-label="Google Review">
+                  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+                </div>
+              </div>
+              <p class="testimonial-card__text">"Super professionale e gentile! Ho fatto le unghie in gel con un design personalizzato e sono rimasta senza parole. Consigliatissima! 💅"</p>
+              <p class="testimonial-card__date">3 weeks ago</p>
+            </div>
+
+            <div class="testimonial-card reveal reveal--delay-3">
+              <div class="testimonial-card__header">
+                <div class="testimonial-card__avatar testimonial-card__avatar--4">VP</div>
+                <div>
+                  <p class="testimonial-card__name">Valeria P.</p>
+                  <div class="testimonial-card__stars">★★★★★</div>
+                </div>
+                <div class="testimonial-card__source" aria-label="Google Review">
+                  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+                </div>
+              </div>
+              <p class="testimonial-card__text">"Best nail studio in Messina, hands down. The rose gold chrome set I got lasted over 3 weeks. I'm a loyal client for life! 👑"</p>
+              <p class="testimonial-card__date">2 months ago</p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+      <div class="container">
+        <div class="about__layout">
+          <div class="about__visual reveal">
+            <div class="about__image-frame">
+              <img src="logo.jpeg" alt="ERA Studio logo — Nail Art, Beauty and Self Care" class="about__logo">
+              <div class="about__frame-corner about__frame-corner--tl" aria-hidden="true"></div>
+              <div class="about__frame-corner about__frame-corner--br" aria-hidden="true"></div>
+            </div>
+            <div class="about__badge" aria-hidden="true">
+              <span class="about__badge-number">1+</span>
+              <span class="about__badge-text">Years of Excellence</span>
+            </div>
+          </div>
+          <div class="about__content reveal reveal--delay-1">
+            <span class="section-label">Our Story</span>
+            <h2 class="section-title">More Than a <em>Studio</em></h2>
+            <p class="about__text">ERA Studio was born from a passion for beauty as ritual — a belief that every person deserves to feel extraordinary. Proudly based in <strong>Messina, Sicily</strong>, we created a space where artistry meets indulgence, where every appointment is a moment to exhale.</p>
+            <p class="about__text">From intricate nail art to precision gel designs, our team brings creativity and warmth to every single service — right here in the heart of Messina.</p>
+            <button type="button" class="btn btn--whatsapp" id="whatsappBtnAbout" aria-haspopup="dialog">
+              <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              Book via WhatsApp
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="contact__grid">
+          <div class="contact__item reveal">
+            <div class="contact__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
+                <circle cx="12" cy="9" r="2.5"/>
+              </svg>
+            </div>
+            <h3 class="contact__label">Find Us</h3>
+            <p class="contact__value">Your Studio Address<br>City, Country</p>
+          </div>
+          <div class="contact__item reveal reveal--delay-1">
+            <div class="contact__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.59 10a19.79 19.79 0 01-3-8.59A2 2 0 012.59 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.09a16 16 0 006 6l.86-.86a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.5v2.42z"/>
+              </svg>
+            </div>
+            <h3 class="contact__label">Call Us</h3>
+            <p class="contact__value">+39 392 580 0378</p>
+          </div>
+          <div class="contact__item reveal reveal--delay-2">
+            <div class="contact__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <path d="M12 6v6l4 2"/>
+              </svg>
+            </div>
+            <h3 class="contact__label">Hours</h3>
+            <p class="contact__value">Mon – Sat: 10am – 8pm<br>Sun: 11am – 6pm</p>
+          </div>
+          <div class="contact__item reveal reveal--delay-3">
+            <div class="contact__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+              </svg>
+            </div>
+            <h3 class="contact__label">Follow Us</h3>
+            <p class="contact__value">@era.studio</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__layout">
+        <div class="footer__brand">
+          <img src="logo.jpeg" alt="ERA Studio" class="footer__logo">
+          <p class="footer__tagline">Nail Art &bull; Beauty &bull; Self Care</p>
+        </div>
+        <nav class="footer__nav" aria-label="Footer navigation">
+          <ul role="list">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#booking">Book Now</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 ERA Studio. All rights reserved.</p>
+        <p class="footer__credit">Made with ♥</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <button type="button" class="wa-float" id="waFloat" aria-label="Book via WhatsApp" aria-haspopup="dialog">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </button>
+
+  <!-- WhatsApp Modal -->
+  <div class="wa-modal" id="waModal" role="dialog" aria-modal="true" aria-label="Book via WhatsApp" hidden>
+    <div class="wa-modal__backdrop" id="waBackdrop"></div>
+    <div class="wa-modal__card">
+      <button class="wa-modal__close" id="waClose" aria-label="Close dialog">✕</button>
+      <div class="wa-modal__icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      </div>
+      <h3 class="wa-modal__title">Book via WhatsApp</h3>
+      <p class="wa-modal__subtitle">Chat with us directly to reserve your appointment at ERA Studio, Messina.</p>
+      <p class="wa-modal__number">+39 392 580 0378</p>
+      <div class="wa-modal__divider"></div>
+      <a href="https://wa.me/393925800378" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--full">
+        <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Open in WhatsApp
+      </a>
+    </div>
+  </div>
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>
